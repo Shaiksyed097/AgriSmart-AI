@@ -1,0 +1,5 @@
+{
+  "artifact": "model_pipeline.joblib",
+  "scikit_learn_training_version": "1.9.1",
+  "compatibility_note": "Use the exact scikit-learn version to load this pickle/joblib artifact. Cross-version loading is not guaranteed."
+}

@@ -1,0 +1,166 @@
+{
+  "project_title": "AgriSmart AI: Intelligent Crop Recommendation System Using Machine Learning",
+  "model_name": "Ensemble 4: Stacking Classifier",
+  "model_version": "1.0.0",
+  "artifact_filename": "model_pipeline.joblib",
+  "input_features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "engineered_features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall",
+    "NPK_total",
+    "N_to_P_ratio",
+    "N_to_K_ratio",
+    "P_to_K_ratio",
+    "temp_humidity_index",
+    "moisture_supply_index",
+    "ph_deviation_neutral"
+  ],
+  "num_classes": 22,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "metrics": {
+    "test_accuracy": 0.9939,
+    "test_macro_precision": 0.9943,
+    "test_macro_recall": 0.9939,
+    "test_macro_f1": 0.9939,
+    "test_macro_roc_auc": 1.0,
+    "test_macro_pr_auc": 1.0
+  },
+  "leaderboard": [
+    {
+      "Model": "Ensemble 1: Random Forest (Tuned)",
+      "Category": "Ensemble",
+      "Val_Accuracy": 0.9939,
+      "Val_Macro_Precision": 0.9943,
+      "Val_Macro_Recall": 0.9939,
+      "Val_Macro_F1": 0.9939,
+      "Val_Macro_ROC_AUC": 1.0,
+      "Train_Time_s": 0.0
+    },
+    {
+      "Model": "Ensemble 4: Stacking Classifier",
+      "Category": "Ensemble",
+      "Val_Accuracy": 0.9939,
+      "Val_Macro_Precision": 0.9943,
+      "Val_Macro_Recall": 0.9939,
+      "Val_Macro_F1": 0.9939,
+      "Val_Macro_ROC_AUC": 1.0,
+      "Train_Time_s": 83.0217
+    },
+    {
+      "Model": "Ensemble 2: AdaBoost",
+      "Category": "Ensemble",
+      "Val_Accuracy": 0.9909,
+      "Val_Macro_Precision": 0.9918,
+      "Val_Macro_Recall": 0.9909,
+      "Val_Macro_F1": 0.991,
+      "Val_Macro_ROC_AUC": 0.9997,
+      "Train_Time_s": 2.5434
+    },
+    {
+      "Model": "Ensemble 3: Gradient Boosting",
+      "Category": "Ensemble",
+      "Val_Accuracy": 0.9879,
+      "Val_Macro_Precision": 0.9896,
+      "Val_Macro_Recall": 0.9879,
+      "Val_Macro_F1": 0.988,
+      "Val_Macro_ROC_AUC": 1.0,
+      "Train_Time_s": 35.5365
+    },
+    {
+      "Model": "SVM (RBF Kernel)",
+      "Category": "Individual ML",
+      "Val_Accuracy": 0.9879,
+      "Val_Macro_Precision": 0.989,
+      "Val_Macro_Recall": 0.9879,
+      "Val_Macro_F1": 0.9878,
+      "Val_Macro_ROC_AUC": 1.0,
+      "Train_Time_s": 0.3912
+    },
+    {
+      "Model": "SVM (RBF - Tuned)",
+      "Category": "Individual ML (Tuned)",
+      "Val_Accuracy": 0.9879,
+      "Val_Macro_Precision": 0.989,
+      "Val_Macro_Recall": 0.9879,
+      "Val_Macro_F1": 0.9878,
+      "Val_Macro_ROC_AUC": 1.0,
+      "Train_Time_s": NaN
+    },
+    {
+      "Model": "Decision Tree",
+      "Category": "Individual ML",
+      "Val_Accuracy": 0.9818,
+      "Val_Macro_Precision": 0.9829,
+      "Val_Macro_Recall": 0.9818,
+      "Val_Macro_F1": 0.9815,
+      "Val_Macro_ROC_AUC": 0.9905,
+      "Train_Time_s": 0.0442
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "Category": "Individual ML",
+      "Val_Accuracy": 0.9788,
+      "Val_Macro_Precision": 0.9799,
+      "Val_Macro_Recall": 0.9788,
+      "Val_Macro_F1": 0.9788,
+      "Val_Macro_ROC_AUC": 0.9967,
+      "Train_Time_s": 0.0173
+    },
+    {
+      "Model": "Logistic Regression",
+      "Category": "Individual ML",
+      "Val_Accuracy": 0.9758,
+      "Val_Macro_Precision": 0.9772,
+      "Val_Macro_Recall": 0.9758,
+      "Val_Macro_F1": 0.9757,
+      "Val_Macro_ROC_AUC": 0.9999,
+      "Train_Time_s": 0.1416
+    },
+    {
+      "Model": "Baseline (Dummy Stratified)",
+      "Category": "Baseline",
+      "Val_Accuracy": 0.0394,
+      "Val_Macro_Precision": 0.0408,
+      "Val_Macro_Recall": 0.0394,
+      "Val_Macro_F1": 0.0398,
+      "Val_Macro_ROC_AUC": NaN,
+      "Train_Time_s": NaN
+    }
+  ]
+}
