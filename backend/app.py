@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes.prediction import router as prediction_router
+from backend.routes.prediction import router as prediction_router
 
 app = FastAPI(
     title="AgriSmart AI - Crop Recommendation API",
